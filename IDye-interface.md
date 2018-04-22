@@ -1,4 +1,4 @@
-#IDye
+# IDye
 
 The `IDye` interface, available within the `ShaderLib.Dyes` namespace, allows for easy creation of dye items that do not rely on a shader bound to their item ID. While ShaderLib will normally look for a bound shader when applying dyes, any modded dyes that implement `IDye`'s `DyeID` property will use `DyeID` as the shader ID instead.
 
