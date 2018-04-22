@@ -26,10 +26,12 @@ public virtual bool Autoload()
 // Defaults to true; override to disable autoloading or run code on autoload.
 
 public virtual void PreApply(Entity e, DrawData? drawData)
-// Override this to run effects when the shader is applied. Change the color, pass name, etc.
+// Override this to run effects when the shader is applied. 
+// Change the color, pass name, etc.
 
 public override void Apply(Entity e, DrawData? drawData)
-// Override this to change how the shader itself applies. Not recommended unless you really know what you're doing.
+// Override this to change how the shader itself applies. 
+// Not recommended unless you really know what you're doing.
 
 public override TagCompound Save()
 // Override to save custom data when this shader is saved.
