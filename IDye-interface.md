@@ -10,3 +10,5 @@ public class MyDye : ModItem,IDye
     public override DyeID => ShaderLoader.GetModShader<MyShader>(mod).ID;
 }
 ```
+
+Please note that after implementing `IDye` you will still have to set `item.dye` to be greater than 0 or the game won't let you equip it.
