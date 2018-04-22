@@ -1,6 +1,6 @@
 # ModArmorShaderData
 
-This class is used to create custom programming for a shader, which can be applied to players, items, projectiles, or NPCs.
+This class is used to create custom programming for a shader, which can be applied to players, items, projectiles, or NPCs. Create a subclass of this class to utilize its features.
 
 ## Properties
 
