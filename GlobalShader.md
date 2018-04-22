@@ -1,6 +1,6 @@
 # GlobalShader
 
-The GlobalShader class is where all of ShaderLib's hooks for applying shaders to various in-game objects are located.
+The GlobalShader class is where all of ShaderLib's hooks for applying shaders to various in-game objects are located. Create a subclass of this class to utilize its features.
 
 ## Properties
 ```cs
