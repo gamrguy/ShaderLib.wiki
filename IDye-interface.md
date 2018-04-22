@@ -8,4 +8,5 @@ Using `IDye` is very simple to implement; here's an example:
 public class MyDye : ModItem,IDye
 {
     public override DyeID => ShaderLoader.GetModShader<MyShader>(mod.Name).ID;
-}```
+}
+```
