@@ -7,7 +7,7 @@ This class is used to create custom programming for a shader, which can be appli
 ```cs
 public Mod Mod                   // Access your Mod instance here.
 public virtual string Name       // The Name of this object. Defaults to class name; override to change it.
-public int ID                    // ID of this shader within the vanilla system (GameShaders.Armor)
+public int ShaderID              // ID of this shader (contains numerical ID and mod name/shader name)
 public virtual int? BoundItemID  // Defaults to null; override to set an item ID to bind this shader to
 
 public Color Primary        // Primary color
