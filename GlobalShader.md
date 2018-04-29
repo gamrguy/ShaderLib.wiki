@@ -14,11 +14,11 @@ public virtual bool Autoload()
 // True by default. 
 // Override to disable autoloading or run code on autoload.
 
-public virtual int ItemInventoryShader(Item item, SpriteBatch spriteBatch, Vector2 position, Rectangle frame, Color drawColor, Color itemColor, Vector2 origin, float scale)
+public virtual ShaderID ItemInventoryShader(Item item, SpriteBatch spriteBatch, Vector2 position, Rectangle frame, Color drawColor, Color itemColor, Vector2 origin, float scale)
 // Override to provide a shader when an item is in the inventory.
 // Return the shader ID of the desired shader.
 
-public virtual int ItemWorldShader(Item item, SpriteBatch spriteBatch, Color lightColor, Color alphaColor, ref float rotation, ref float scale, int whoAmI)
+public virtual ShaderID ItemWorldShader(Item item, SpriteBatch spriteBatch, Color lightColor, Color alphaColor, ref float rotation, ref float scale, int whoAmI)
 // Override to provide a shader when an item is in the world.
 // Return the shader ID of the desired shader.
 
